@@ -10,8 +10,7 @@ The system was deployed in a recycling plant. This repository holds a
 cleaned-up version of the vision code I wrote for it, plus a simulator so
 it runs without the camera, the trained model or the robot.
 
-Project write-up: **[A Robot That Sorts Plastic Waste on a Moving Conveyor](TODO-WEBSITE-URL/posts/post_06/)**
-<!-- TODO: replace TODO-WEBSITE-URL once the portfolio site is live. -->
+Project write-up: **[A Robot That Sorts Plastic Waste on a Moving Conveyor](https://andresgaona7.github.io/posts/post_06/)**
 
 ## What the code shows
 
