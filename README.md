@@ -37,7 +37,7 @@ deployment) and share nothing but the registers.
 
 ## Run it
 
-Python 3.9 or newer. The core and the simulation need only numpy:
+Python 3.10 or newer. The core and the simulation need only numpy:
 
 ```sh
 pip install numpy pytest
