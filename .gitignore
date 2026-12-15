@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.DS_Store
+# model files and outputs; never commit weights or recorded images
+*.weights
+*.cfg
+*.names
+*.png
+*.jpg
+saved_frames/
